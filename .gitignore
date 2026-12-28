@@ -8,3 +8,5 @@ dist/
 yt-dlp
 dj-crate-backend-9925caeccec0.json
 cookies.txt
+.DS_Store
+*.mp3
